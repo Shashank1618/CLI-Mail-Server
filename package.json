@@ -1,0 +1,17 @@
+{
+  "name": "mta-server",
+  "version": "1.0.0",
+  "description": "CLI based Mail transfer server",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "mailparser": "^3.9.0",
+    "smtp-server": "^3.16.1"
+  },
+  "devDependencies": {}
+}

@@ -1,0 +1,22 @@
+[2025-12-09T06:37:43.812Z] [INFO] Connection from 127.0.0.1
+[2025-12-09T06:39:35.219Z] [INFO] MAIL FROM: sender@test.com
+[2025-12-09T06:39:35.222Z] [INFO] RCPT TO: receiver@test.com
+[2025-12-09T06:41:36.067Z] [INFO] Loaded 0 emails from storage
+[2025-12-09T06:41:41.338Z] [INFO] Connection from 127.0.0.1
+[2025-12-09T06:42:21.090Z] [INFO] MAIL FROM: shashank@gmail.com
+[2025-12-09T06:42:47.618Z] [INFO] RCPT TO: abc@gmail.com
+[2025-12-09T06:46:03.052Z] [INFO] Connection closed: 127.0.0.1
+[2025-12-09T06:47:15.030Z] [INFO] Connection from 127.0.0.1
+[2025-12-09T06:47:42.913Z] [INFO] MAIL FROM: shashank@gmail.com
+[2025-12-09T06:48:03.993Z] [INFO] RCPT TO: abc@gmail.com
+[2025-12-09T06:49:12.078Z] [INFO] Email saved: ID=1 From=shashank@gmail.com Subject="mta test mail"
+[2025-12-09T06:49:16.197Z] [INFO] Connection closed: 127.0.0.1
+[2025-12-09T06:55:16.450Z] [INFO] Connection from 127.0.0.1
+[2025-12-09T06:55:24.370Z] [INFO] MAIL FROM: sender@test.com
+[2025-12-09T06:55:24.371Z] [INFO] RCPT TO: receiver@test.com
+[2025-12-09T06:56:02.631Z] [INFO] Loaded 1 emails from storage
+[2025-12-09T06:57:07.740Z] [INFO] Connection from 127.0.0.1
+[2025-12-09T06:58:32.669Z] [INFO] MAIL FROM: sender@outlook.com
+[2025-12-09T06:58:47.795Z] [INFO] RCPT TO: receiver@gmail.com
+[2025-12-09T06:59:37.430Z] [INFO] Email saved: ID=2 From=sender@outlook.com Subject="(No Subject)"
+[2025-12-09T06:59:41.924Z] [INFO] Connection closed: 127.0.0.1
